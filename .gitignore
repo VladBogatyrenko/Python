@@ -16,4 +16,8 @@ env/
 Thumbs.db
 EOF
 
+lab1/data/measurements/*
+lab1/data/profile/*
 
+lab2/data/measurements/*
+lab2/data/profile/*

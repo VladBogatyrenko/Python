@@ -35,4 +35,3 @@ if len(sys.argv)>1:
     main(file_path, cities_dict)
 else:
     print(f"Ошибка: Файл не указан")
-
